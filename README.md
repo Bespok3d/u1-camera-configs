@@ -43,11 +43,11 @@ command; the printer-side adapter realizes it.
 
 ## Build locally
 
-Needs Node.js 20+. Builds run through the shared `Bespok3d/b3-builder` tool:
+Needs Node.js 20+. Builds run through the shared `@bespok3d/builder` tool:
 
 ```sh
-npm install github:Bespok3d/b3-builder
-npx b3-builder build --source ./webcam-builtin --atom-repo Bespok3d/u1-camera-configs
+npm install -g @bespok3d/builder
+b3-builder build --source ./webcam-builtin --atom-repo Bespok3d/u1-camera-configs
 # -> dist/webcam-builtin-<ver>.b3 + dist/webcam-builtin.atom.json
 ```
 
